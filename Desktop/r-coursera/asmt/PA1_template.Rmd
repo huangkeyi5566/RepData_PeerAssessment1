@@ -2,7 +2,9 @@
 title: "PA1_template"
 author: "Keyi"
 date: "2026-04-10"
-output: html_document
+output: 
+  html_document: default
+  github_document: default
 ---
 
 ```{r setup, include=FALSE}
